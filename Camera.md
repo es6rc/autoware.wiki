@@ -1,4 +1,4 @@
-# Hardware
+# Camera Hardware
 ## Sensor -- [Blackfly S BFS-U3-13Y3C](https://www.ptgrey.com/products/blackfly-s-usb3/?model=BFS-U3-13Y3C-C)
 ### MODEL: 1.3 MP, 1280 X 1024, COLOR, 170 FPS, ON SEMI PYTHON 1300
 **OVERVIEWS**
@@ -25,7 +25,7 @@
 
  ITEM | VALUE
  :--: | :---:               
- Image Processing  |  Color correction matri×, gamma, lookup table, saturation, and sharpness
+ Image Processing  |  Color correction matrix, gamma, lookup table, saturation, and sharpness
  Acquisition Modes  |  Continuous, Single Frame, Multi Frame
  Flash Memory  |  6 MB non-volatile memory
  Image Buffer  |  240 MB
@@ -66,3 +66,24 @@ Power Requirements  |  8-24 V via GPIO or 5 V via USB3
  Port  |  USB 3 Port
  Operating System  |  Windows or Linux (32–bit or 64–bit)
  CPU  |  3.1 GHz or equivalent CPU
+
+ ## Lens -- [FUJINON DF6HA-1B](https://www.rmaelectronics.com/fujinon-df6ha-1b-1-2-6mm-f1-2-manual-iris-c-mount-lens-1-5-megapixel-rated/)
+
+
+**TECHNICAL Specification**
+
+ ITEM | VALUE
+ :--: | :---:
+Format  |  1/2"
+Mount  |  C-Mount
+Focal length  |  6 mm
+Focus  |  Manual
+Iris Range  |  F1.2 - F16
+Iris  |  Manual
+Back Focal Distance (In Air)  |  11.44 mm
+Exit Pupil Position (From Image Plane)  |  -46 mm
+Object Dimensions at M.O.D.  |  122 × 92 mm
+Angular Field of View  |  56°09′ × 43°36′
+Focusing Range (From Front of the Lens)  |  ∞ - 0.1 m
+Filter Thread  |  M27 × 0.5 mm
+Mass  |  55 g
