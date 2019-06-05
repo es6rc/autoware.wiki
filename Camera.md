@@ -1,3 +1,36 @@
+# Camera Setup
+### Prerequisites
+*attribute to [spinnaker_sdk_camera_driver](https://github.com/neufieldrobotics/spinnaker_sdk_camera_driver)*
+
+The pre-requisites for this repo include:
+* ros-kinetic-desktop-full
+* Download and install [spinnaker SDK](https://flir.app.boxcn.net/v/SpinnakerSDK/folder/74727114471)
+* ros-kinetic-cv-bridge
+* ros-kinetic-image-transport
+* libunwind-dev
+
+```bash
+# after installing spinnaker verify that you can run your cameras with SpinView
+
+# after installing ros, install other pre-requisites with: 
+
+$ sudo apt install libunwind-dev ros-kinetic-cv-bridge ros-kinetic-image-transport
+
+# After Downloading spinnaker SDK
+$ cd <path/to/download>; tar xvzf <file>.tar.gz; cd <extracted/path>
+$ ./install_spinnaker.sh
+```
+
+### Running
+Follow the Autoware_spinnaker runtime_manager or [launch method](https://github.com/autowarefoundation/autoware/tree/master/ros/src/sensing/drivers/camera/packages/pointgrey#spinnaker).
+### Other reference
+[Sensor Manual1](https://flir.app.boxcn.net/s/4nmu4yffg9h7qov46w5ijcude99nks0u/file/418603801042)\
+[Sensor Manual2](http://www.ux.uis.no/~karlsk/ELE610/BFLY-U3_GettingStarted.pdf)\
+[SpinView App](https://flir.app.boxcn.net/s/4nmu4yffg9h7qov46w5ijcude99nks0u/file/418589003904)\
+[USB3.0 Setting](https://www.flir.asia/globalassets/support/iis/application-notes/tan2012007-using-linux-usb3.pdf)
+
+
+
 # Camera Hardware
 ## Sensor -- [Blackfly S BFS-U3-13Y3C](https://www.ptgrey.com/products/blackfly-s-usb3/?model=BFS-U3-13Y3C-C)
 ### MODEL: 1.3 MP, 1280 X 1024, COLOR, 170 FPS, ON SEMI PYTHON 1300
