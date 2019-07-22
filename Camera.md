@@ -44,7 +44,7 @@ If this method fails to set the memory limit, run the following command:\
 To confirm that you have successfully updated the memory limit, run the following command:\
 ``cat /sys/module/usbcore/parameters/usbfs_memory_mb``
 ### Running
-Follow the Autoware_spinnaker runtime_manager or [launch method](https://github.com/autowarefoundation/autoware/tree/master/ros/src/sensing/drivers/camera/packages/pointgrey#spinnaker).
+Follow the Autoware_spinnaker runtime_manager or [launch method](https://github.com/es6rc/autoware/tree/master/ros/src/sensing/drivers/camera/packages/pointgrey#spinnaker).
 ### Other reference
 [Sensor Manual1](https://flir.app.boxcn.net/s/4nmu4yffg9h7qov46w5ijcude99nks0u/file/418603801042)\
 [Sensor Manual2](http://www.ux.uis.no/~karlsk/ELE610/BFLY-U3_GettingStarted.pdf)\
